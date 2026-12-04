@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeicob Beltrán — Desarrollador de Software</title>
+    <meta name="description" content="Portafolio de Jeicob Alexander Beltrán Ulcué, desarrollador de software en formación en el SENA. Bogotá, Colombia.">
+    <meta name="theme-color" content="#fcfbf8">
+
+    <!-- Fuentes: Instrument Serif (títulos) e Inter (texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="cargando">
+
+    <!-- ===================== PANTALLA DE CARGA ===================== -->
+    <div id="carga" aria-hidden="true">
+        <div class="carga-centro">
+            <p class="carga-nombre">Jeicob <em>Beltrán</em></p>
+            <p class="carga-sub">Portafolio · Desarrollo de software</p>
+        </div>
+        <div class="carga-linea"><span id="carga-barra"></span></div>
+        <p class="carga-numero"><span id="carga-numero">0</span></p>
+    </div>
+
+    <!-- ===================== ENCABEZADO ===================== -->
+    <header class="encabezado" id="encabezado">
+        <div class="contenedor encabezado-fila">
+            <a href="#inicio" class="marca">Jeicob Beltrán</a>
+
+            <nav class="menu" aria-label="Menú principal">
+                <a href="#proyectos">Proyectos</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#formacion">Formación</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <button class="btn-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-movil">
+                <span class="btn-menu-texto">Menú</span>
+                <span class="btn-menu-icono" aria-hidden="true"><i></i><i></i></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menú de celular: panel que entra desde la derecha -->
+    <div class="menu-movil" id="menu-movil" aria-hidden="true">
+        <nav aria-label="Menú en celular">
+            <a href="#proyectos"><small>01</small>Proyectos</a>
+            <a href="#sobre-mi"><small>02</small>Sobre mí</a>
+            <a href="#habilidades"><small>03</small>Habilidades</a>
+            <a href="#formacion"><small>04</small>Formación</a>
+            <a href="#contacto"><small>05</small>Contacto</a>
+        </nav>
+        <p class="menu-movil-pie">jeicobulcue3@gmail.com</p>
+    </div>
+
+    <main>
+        <!-- ===================== INICIO ===================== -->
+        <!-- Portada a pantalla completa con foto de fondo (estilo Maison) -->
+        <section id="inicio" class="inicio">
+            <div class="inicio-fondo" aria-hidden="true">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="img/fondo-inicio-movil.jpg">
+                    <img src="img/fondo-inicio.jpg" alt="" id="fondo-imagen">
+                </picture>
+            </div>
+
+            <div class="contenedor inicio-contenido">
+                <p class="etiqueta aparecer">Desarrollo de software · Bogotá</p>
+                <h1 class="aparecer">Soluciones <em>prácticas</em>,<br>código limpio.</h1>
+                <p class="inicio-lead aparecer">Soy Jeicob Alexander Beltrán Ulcué, tecnólogo en formación en Análisis y Desarrollo de Software del SENA. Trabajo con desarrollo web y bases de datos, y estoy aprendiendo desarrollo móvil con Flutter.</p>
+                <div class="inicio-acciones aparecer">
+                    <a href="#proyectos" class="boton boton-terracota">Ver proyectos <span aria-hidden="true">→</span></a>
+                    <a href="Hoja_de_vida_Jeicob_Beltran.pdf" class="enlace-flecha enlace-claro" download>Descargar hoja de vida <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+
+            <a href="#proyectos" class="inicio-bajar aparecer" aria-label="Bajar a proyectos">
+                <span>Desliza</span>
+                <i aria-hidden="true">↓</i>
+            </a>
+        </section>
+
+        <!-- Franja de tecnologías -->
+        <div class="franja" aria-label="Tecnologías">
+            <div class="franja-pista">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Flutter</span><span>Dart</span><span>Git</span><span>GitHub</span>
+                <span aria-hidden="true">HTML5</span><span aria-hidden="true">CSS3</span><span aria-hidden="true">JavaScript</span><span aria-hidden="true">Bootstrap</span><span aria-hidden="true">MySQL</span><span aria-hidden="true">PostgreSQL</span><span aria-hidden="true">MongoDB</span><span aria-hidden="true">Flutter</span><span aria-hidden="true">Dart</span><span aria-hidden="true">Git</span><span aria-hidden="true">GitHub</span>
+            </div>
+        </div>
+
+        <!-- ===================== PROYECTOS ===================== -->
+        <!-- En computador: galería que se mueve hacia el lado al bajar.
+             En tablet y celular: tarjetas una debajo de la otra. -->
+        <section id="proyectos" class="proyectos">
+            <div class="proyectos-fijo">
+                <div class="contenedor proyectos-cabecera">
+                    <p class="etiqueta">(01) Trabajo seleccionado</p>
+                    <h2>Proyectos</h2>
+                    <p class="proyectos-contador" aria-hidden="true"><span id="proyecto-actual">01</span> / 04</p>
+                </div>
+
+                <div class="galeria" id="galeria">
+                    <article class="proyecto">
+                        <a href="https://github.com/jeicobworld" target="_blank" rel="noopener" class="proyecto-imagen fondo-menta">
+                            <img src="img/alimcheck.png" alt="Logo de AlimCheck" loading="lazy">
+                            <span class="proyecto-ver">Ver en GitHub →</span>
+                        </a>
+                        <div class="proyecto-info">
+                            <p class="proyecto-meta"><span>01</span> SENA · 2026</p>
+                            <h3>AlimCheck</h3>
+                            <p>Seguimiento y recordatorio de medicamentos: base de datos, plataforma web para cuidadores e integración con el dispositivo físico AlimBox.</p>
+                            <ul class="etiquetas"><li>Base de datos</li><li>Web</li><li>IoT</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <a href="https://github.com/jeicobworld" target="_blank" rel="noopener" class="proyecto-imagen fondo-azul">
+                            <img src="img/allypay.svg" alt="Logo de AllyPay" loading="lazy">
+                            <span class="proyecto-ver">Ver en GitHub →</span>
+                        </a>
+                        <div class="proyecto-info">
+                            <p class="proyecto-meta"><span>02</span> SENA · 2026</p>
+                            <h3>AllyPay</h3>
+                            <p>Gestión de prestamistas, deudores, préstamos y pagos, con modelado de base de datos, diseño de interfaces y plataforma web.</p>
+                            <ul class="etiquetas"><li>Base de datos</li><li>Web</li><li>UI</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <a href="https://github.com/jeicobworld" target="_blank" rel="noopener" class="proyecto-imagen fondo-arena">
+                            <img src="img/gero-yogurt.jpg" alt="Logo de Gero-Yogurt" loading="lazy">
+                            <span class="proyecto-ver">Ver en GitHub →</span>
+                        </a>
+                        <div class="proyecto-info">
+                            <p class="proyecto-meta"><span>03</span> Web · 2025</p>
+                            <h3>Empresa Gero-Yogurt</h3>
+                            <p>Sitio web para la empresa Gero-Yogurt, con la presentación de la marca y sus productos, diseño adaptable y elementos interactivos.</p>
+                            <ul class="etiquetas"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+                        </div>
+                    </article>
+
+                    <article class="proyecto">
+                        <a href="https://github.com/jeicobworld" target="_blank" rel="noopener" class="proyecto-imagen fondo-oscuro">
+                            <img src="img/proyecto-conjunto.png" alt="Logo del proyecto en conjunto" loading="lazy">
+                            <span class="proyecto-ver">Ver en GitHub →</span>
+                        </a>
+                        <div class="proyecto-info">
+                            <p class="proyecto-meta"><span>04</span> En proceso</p>
+                            <h3>Proyecto en conjunto</h3>
+                            <p>Proyecto web desarrollado en equipo con Edwin y Daniel. Actualmente trabajamos en el diseño, la estructura y las funcionalidades.</p>
+                            <ul class="etiquetas"><li>Trabajo en equipo</li><li>HTML5</li><li>CSS3</li></ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Barra de avance de la galería -->
+                <div class="contenedor"><div class="galeria-avance"><span id="galeria-barra"></span></div></div>
+            </div>
+        </section>
+
+        <!-- ===================== SOBRE MÍ ===================== -->
+        <section id="sobre-mi" class="seccion contenedor">
+            <div class="rejilla">
+                <div class="col-etiqueta">
+                    <p class="etiqueta aparecer">(02) Sobre mí</p>
+                    <figure class="sobre-foto aparecer">
+                        <div class="foto-marco">
+                            <img src="img/jeicob.jpg" alt="Jeicob Beltrán" width="435" height="474" loading="lazy">
+                        </div>
+                        <figcaption>Jeicob A. Beltrán U. — 2026</figcaption>
+                    </figure>
+                </div>
+                <div class="col-contenido">
+                    <p class="texto-grande aparecer">Me gusta convertir ideas en herramientas que la gente <em>realmente usa</em>: desde una página web para un cliente hasta un sistema que recuerda a alguien tomar su medicamento.</p>
+                    <div class="sobre-columnas aparecer">
+                        <p>Soy técnico en Programación de Software y actualmente curso la tecnología en Análisis y Desarrollo de Software en el SENA. He trabajado en proyectos de diseño de interfaces, programación y gestión de bases de datos, tanto solo como en equipo.</p>
+                        <p>Me caracterizo por el pensamiento analítico, la resolución de problemas y el aprendizaje continuo. Hoy estoy fortaleciendo el desarrollo móvil con Flutter y Dart, y busco una oportunidad para aportar y seguir creciendo.</p>
+                    </div>
+                    <dl class="cifras aparecer">
+                        <div><dt>Proyectos</dt><dd>04</dd></div>
+                        <div><dt>Tecnologías</dt><dd>10+</dd></div>
+                        <div><dt>Idiomas</dt><dd>03</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== HABILIDADES (acordeón) ===================== -->
+        <section id="habilidades" class="seccion contenedor">
+            <div class="rejilla">
+                <p class="etiqueta col-etiqueta aparecer">(03) Habilidades</p>
+                <div class="col-contenido">
+                    <h2 class="titulo-seccion aparecer">Lo que sé <em>hacer</em></h2>
+
+                    <div class="acordeon">
+                        <details class="aparecer" open>
+                            <summary><span class="acordeon-num">01</span>Desarrollo web<span class="acordeon-signo" aria-hidden="true"></span></summary>
+                            <div class="acordeon-cuerpo">
+                                <p>Páginas y aplicaciones web adaptables a cualquier pantalla, con interfaces claras e interactivas.</p>
+                                <ul class="etiquetas"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li></ul>
+                            </div>
+                        </details>
+                        <details class="aparecer">
+                            <summary><span class="acordeon-num">02</span>Bases de datos<span class="acordeon-signo" aria-hidden="true"></span></summary>
+                            <div class="acordeon-cuerpo">
+                                <p>Modelado, diseño y gestión de bases de datos relacionales y no relacionales.</p>
+                                <ul class="etiquetas"><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li></ul>
+                            </div>
+                        </details>
+                        <details class="aparecer">
+                            <summary><span class="acordeon-num">03</span>Desarrollo móvil<span class="acordeon-signo" aria-hidden="true"></span></summary>
+                            <div class="acordeon-cuerpo">
+                                <p>En aprendizaje: aplicaciones móviles multiplataforma.</p>
+                                <ul class="etiquetas"><li>Flutter</li><li>Dart</li></ul>
+                            </div>
+                        </details>
+                        <details class="aparecer">
+                            <summary><span class="acordeon-num">04</span>Herramientas<span class="acordeon-signo" aria-hidden="true"></span></summary>
+                            <div class="acordeon-cuerpo">
+                                <p>Control de versiones, editores y modelado 3D básico.</p>
+                                <ul class="etiquetas"><li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>Android Studio</li><li>Blender</li></ul>
+                            </div>
+                        </details>
+                        <details class="aparecer">
+                            <summary><span class="acordeon-num">05</span>Habilidades personales<span class="acordeon-signo" aria-hidden="true"></span></summary>
+                            <div class="acordeon-cuerpo">
+                                <ul class="etiquetas"><li>Resolución de problemas</li><li>Trabajo en equipo</li><li>Lógica de programación</li><li>Pensamiento analítico</li><li>Aprendizaje autónomo</li><li>Puntualidad</li></ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== FORMACIÓN E IDIOMAS ===================== -->
+        <section id="formacion" class="seccion contenedor">
+            <div class="rejilla">
+                <p class="etiqueta col-etiqueta aparecer">(04) Formación</p>
+                <div class="col-contenido">
+                    <h2 class="titulo-seccion aparecer">Mi <em>camino</em></h2>
+
+                    <ol class="lista-filas">
+                        <li class="aparecer">
+                            <span class="fila-año">2026 — Hoy</span>
+                            <span class="fila-titulo">Tecnólogo en Análisis y Desarrollo de Software</span>
+                            <span class="fila-lugar">SENA</span>
+                        </li>
+                        <li class="aparecer">
+                            <span class="fila-año">2025</span>
+                            <span class="fila-titulo">Técnico en Programación de Software</span>
+                            <span class="fila-lugar">SENA</span>
+                        </li>
+                        <li class="aparecer">
+                            <span class="fila-año">2025</span>
+                            <span class="fila-titulo">Bachiller</span>
+                            <span class="fila-lugar">Colegio Manuel Cepeda Vargas</span>
+                        </li>
+                    </ol>
+
+                    <h3 class="subtitulo aparecer">Idiomas</h3>
+                    <ul class="idiomas">
+                        <li class="aparecer"><span>Español</span><span class="idioma-barra" style="--nivel: 100%"></span><span>Nativo</span></li>
+                        <li class="aparecer"><span>Inglés</span><span class="idioma-barra" style="--nivel: 40%"></span><span>A2</span></li>
+                        <li class="aparecer"><span>Portugués</span><span class="idioma-barra" style="--nivel: 20%"></span><span>A1</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CONTACTO ===================== -->
+        <section id="contacto" class="contacto">
+            <div class="contenedor">
+                <p class="etiqueta aparecer">(05) Contacto</p>
+                <h2 class="contacto-titulo aparecer">¿Tienes una oportunidad o un proyecto? <em>Hablemos.</em></h2>
+                <a href="mailto:jeicobulcue3@gmail.com" class="contacto-correo aparecer">jeicobulcue3@gmail.com <span aria-hidden="true">↗</span></a>
+
+                <div class="contacto-rejilla">
+                    <form id="formulario" class="formulario aparecer">
+                        <div class="campo">
+                            <input type="text" id="nombre" name="nombre" placeholder=" " required>
+                            <label for="nombre">Nombre</label>
+                        </div>
+                        <div class="campo">
+                            <input type="email" id="correo" name="correo" placeholder=" " required>
+                            <label for="correo">Correo electrónico</label>
+                        </div>
+                        <div class="campo">
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder=" " required></textarea>
+                            <label for="mensaje">Mensaje</label>
+                        </div>
+                        <button type="submit" class="boton boton-claro">Enviar mensaje</button>
+                        <p class="formulario-nota">Se abrirá tu aplicación de correo con el mensaje listo.</p>
+                    </form>
+
+                    <ul class="contacto-enlaces aparecer">
+                        <li><span>Teléfono</span><a href="tel:+573104458704">+57 310 445 8704</a></li>
+                        <li><span>WhatsApp</span><a href="https://wa.me/573104458704" target="_blank" rel="noopener">Escribir mensaje ↗</a></li>
+                        <li><span>GitHub</span><a href="https://github.com/jeicobworld" target="_blank" rel="noopener">jeicobworld ↗</a></li>
+                        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/jeicob-beltran" target="_blank" rel="noopener">jeicob-beltran ↗</a></li>
+                        <li><span>Ubicación</span><p>Bogotá, Colombia</p></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <p class="pie-nombre">Jeicob <em>Beltrán</em></p>
+            <div class="pie-fila">
+                <span>© <span id="año">2026</span> · Desarrollador de Software</span>
+                <a href="#inicio">Volver arriba ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
